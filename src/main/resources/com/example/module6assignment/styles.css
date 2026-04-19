@@ -1,0 +1,73 @@
+.app-background {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 100% 100%, #f6efe5 0%, #e2edf3 100%);
+}
+
+.form-card,
+.success-card {
+    -fx-background-color: rgba(255, 255, 255, 0.92);
+    -fx-background-radius: 24;
+    -fx-border-radius: 24;
+    -fx-border-color: rgba(31, 56, 76, 0.12);
+    -fx-effect: dropshadow(gaussian, rgba(31, 56, 76, 0.16), 25, 0.18, 0, 8);
+}
+
+.form-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #17324d;
+}
+
+.form-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #4a657a;
+    -fx-wrap-text: true;
+}
+
+.field-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #17324d;
+}
+
+.text-field {
+    -fx-background-color: #fcfdff;
+    -fx-background-radius: 12;
+    -fx-border-color: #c2d0db;
+    -fx-border-radius: 12;
+    -fx-padding: 10 12 10 12;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-border-color: #2d6a8a;
+    -fx-border-width: 1.5;
+}
+
+.helper-text,
+.status-pending {
+    -fx-font-size: 12px;
+    -fx-text-fill: #66798a;
+}
+
+.primary-button {
+    -fx-background-color: #1f6f8b;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-padding: 10 22 10 22;
+    -fx-background-radius: 999;
+    -fx-cursor: hand;
+}
+
+.primary-button:disabled {
+    -fx-background-color: #b0bdc6;
+    -fx-text-fill: #eef3f5;
+}
+
+.summary-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #17324d;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
